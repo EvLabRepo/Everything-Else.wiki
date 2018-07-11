@@ -1,6 +1,7 @@
 This manual will explain how to project SPM-generated data on an average, MNI cortical surface and view it with Freesurfer’s Freeview.
 
-###1. Setup your Freesurfer environment###
+**1. Setup your Freesurfer environment**
+
 Connect to VNC in via bash. In your VNC terminal, type:
 
 export FREESURFER_HOME=/software/Freesurfer/5.3.0
@@ -10,7 +11,7 @@ source $FREESURFER_HOME/SetUpFreeSurfer.sh
 The last line above re-defines your freesurfer home-directory and subjects-directory. You’ll see your defined paths in its printed output.
 
 
-2. Realign an SPM-map with Freesurfer’s average MNI scan
+**2. Realign an SPM-map with Freesurfer’s average MNI scan**
 
 In your terminal, type: mri_convert <MNI_path> <your_path>
 Where <MNI_path> is: /software/Freesurfer/5.3.0/subjects/cvs_avg35_inMNI152/mri/orig.mgz
@@ -26,7 +27,7 @@ NOTE: all scans you use in coregistration (including the maps) should be .nii fi
 NOTE: if the map you are projecting contains only integers (e.g., each ROI is numbered) you might want to use nearest-neighbor interpolation instead of the default trilinear interpolation.
 
 
-3. Create a projection of your map onto a surface
+**3. Create a projection of your map onto a surface**
 In your terminal, type:
 mri_vol2surf --mov <path_to_map> --o <path_of_output> --hemi lh --regheader cvs_avg35_inMNI152 --projdist 1.5
 
@@ -35,7 +36,7 @@ where <path_to_map> is the full path to the SPM map (.nii file type) you coregis
 If you want to project to the right hemisphere instead of the left hemisphere, use rh instead of lh
 If you think not all of your data were projected well, you can adjust the projection distance: use either --projfrac (with an argument between 0 and 1), or --projdist (with a distance in mm)
 
-4. Visualize in freeview
+**4. Visualize in freeview**
 In your terminal, type: freeview
 In the Surfaces tab, load the following surface: /software/Freesurfer/5.3.0/subjects/cvs_avg35_inMNI152/surf/lh.inflated
 Change “curvature” from “threshold” to “binary” (for color purposes)
