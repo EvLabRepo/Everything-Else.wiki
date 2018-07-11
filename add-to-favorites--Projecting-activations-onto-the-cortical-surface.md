@@ -28,6 +28,7 @@ NOTE: if the map you are projecting contains only integers (e.g., each ROI is nu
 
 
 **3. Create a projection of your map onto a surface**
+
 In your terminal, type:
 mri_vol2surf --mov <path_to_map> --o <path_of_output> --hemi lh --regheader cvs_avg35_inMNI152 --projdist 1.5
 
@@ -37,6 +38,7 @@ If you want to project to the right hemisphere instead of the left hemisphere, u
 If you think not all of your data were projected well, you can adjust the projection distance: use either --projfrac (with an argument between 0 and 1), or --projdist (with a distance in mm)
 
 **4. Visualize in freeview**
+
 In your terminal, type: freeview
 In the Surfaces tab, load the following surface: /software/Freesurfer/5.3.0/subjects/cvs_avg35_inMNI152/surf/lh.inflated
 Change “curvature” from “threshold” to “binary” (for color purposes)
