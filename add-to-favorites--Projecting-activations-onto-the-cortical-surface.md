@@ -1,6 +1,6 @@
 This manual will explain how to project SPM-generated data on an average, MNI cortical surface and view it with Freesurfer’s Freeview.
 
-1. Setup your Freesurfer environment
+###1. Setup your Freesurfer environment###
 Connect to VNC in via bash. In your VNC terminal, type:
 
 export FREESURFER_HOME=/software/Freesurfer/5.3.0
