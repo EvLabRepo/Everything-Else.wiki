@@ -1,5 +1,7 @@
 [Code](https://github.com/EvLabRepo/Everything-Else/tree/auto_endnote_references_bot/auto_references_endnote)
 
+This python script will automatically create a references section in APA 6th format using a large exported endnote database of common Ev references. It will also print out any references not found by the script, which can be added manually in endnote.
+
 INSTRUCTIONS:
 
 First, if you can, update endnote_database.txt with current complete evlab endnote database.
