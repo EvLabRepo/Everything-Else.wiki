@@ -66,7 +66,7 @@ For our example, let's set PSDMin to 0 and PSDMax to 12
 **--tnullmin** 
 Minimum inter-trial fixation time
 
-**--tnullmax **
+**--tnullmax**
 Maximum inter-trial fixation time
 
 **--ev label duration nrepetitions**
