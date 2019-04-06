@@ -102,7 +102,8 @@ An Nsearch values of 1000 should be more than enough.
 
 
 
-**Example command**
+**Example command:**
+
 ./optseq2 --ntp 180 --tr 2 --tprescan 0 --psdwin 0 12 --tnullmin 2 --tnullmax 12 --ev Cond_A 8 10 --ev Cond_B 6 5 --ev Cond_C 8 10 --ev Cond_D 6 5 --nkeep 6 --o ORDER --nsearch 1000
 
 
