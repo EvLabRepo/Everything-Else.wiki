@@ -117,7 +117,11 @@ ORDER-002.par
 PARADIGM FILE FORMAT
 This format has five columns:
 
-time (s)</br> numeric event id | event duration (s) | a column of 1's (I don't know why; if anyone does, write it here) | event label
+time (s) <br /> 
+numeric event id <br />
+event duration (s) <br />
+a column of 1's (I don't know why; if anyone does, write it here) <br />
+event label <br />
 
 
 A numeric id of 0 indicates the Null Stimulus (you probably want to show a fixation cross during these)
