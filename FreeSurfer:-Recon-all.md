@@ -1,0 +1,14 @@
+1)     Start up
+>FREESURFER_HOME=/software/freesurfer
+
+>source $FREESURFER_HOME/SetUpFreeSurfer.sh
+
+2)     Set your subj dir
+>Tcsh
+
+>setenv SUBJECTS_DIR /mindhive/evlab/u/*yourpath
+
+3)     Run
+>recon-all -s *wanted_subjname* -i $SUBJECTS_DIR/*filename*.nii -autorecon-all
+
+4)     Wait 20-24 hours :)
