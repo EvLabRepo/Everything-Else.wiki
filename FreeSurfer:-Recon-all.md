@@ -14,3 +14,12 @@
 >recon-all -s *wanted_subjname* -i $SUBJECTS_DIR/*filename*.nii -autorecon-all
 
 4)     Wait 20-24 hours :)
+
+
+Notes on nii file meanings:
+w = normalized
+c1 = grey matter
+c2 = white
+c3 = csf
+
+Least suffixes/prefixes are probably the raw nii
