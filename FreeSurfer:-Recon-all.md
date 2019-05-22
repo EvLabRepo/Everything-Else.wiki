@@ -18,8 +18,12 @@
 
 Notes on nii file meanings:
 w = normalized
+
 c1 = grey matter
+
 c2 = white
+
 c3 = csf
+
 
 Least suffixes/prefixes are probably the raw nii
