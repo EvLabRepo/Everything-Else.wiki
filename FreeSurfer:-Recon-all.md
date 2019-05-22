@@ -4,7 +4,7 @@
 >source $FREESURFER_HOME/SetUpFreeSurfer.sh
 
 2)     Set your subj dir
->Tcsh
+>tcsh
 
 >setenv SUBJECTS_DIR /mindhive/evlab/u/*yourpath
 
