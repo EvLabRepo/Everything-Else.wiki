@@ -8,6 +8,8 @@
 
 >setenv SUBJECTS_DIR /mindhive/evlab/u/*yourpath
 
+> setenv SUBJECTS_DIR /mindhive/evlab/u/Shared/SUBJECTS
+
 3)     Run
 >recon-all -s *wanted_subjname* -i $SUBJECTS_DIR/*filename*.nii -autorecon-all
 
