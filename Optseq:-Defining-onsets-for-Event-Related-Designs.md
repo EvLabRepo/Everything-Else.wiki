@@ -13,6 +13,7 @@ And look at this example script for reference: writeOptseq.txtwriteOptseq.txt
 DetailsDownload1 KB
 
 
+NB: Make sure you have FreeSurfer downloaded when you run this!
 
 Ok, on to the real tutorial! Here's an example that shows you how to run optseq on mindhive
 Let's say you want to code up an event-related fMRI experiment that
